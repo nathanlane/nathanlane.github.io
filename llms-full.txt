@@ -74,6 +74,19 @@ Does the human rights spotlight impact multinationals? We evaluate the effect of
 - [SSRN Working Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3751162)
 - [synthReturn R package](https://github.com/davidkreitmeir/synthReturn)
 
+## Rebuttal to “Historical state and its legacy: another perspective on Dai Viet-Khmer economic division in Vietnam”
+
+https://nathanlane.info/research/historical-state-vietnam-rebuttal/
+
+### Abstract
+
+This comment raises several key concerns: that results disappear when province fixed effects are included, that there is an alternative preferred boundary, and that results are driven by Ho Chi Minh province. We clarify our responses to these concerns, which are also addressed in our original paper, in turn.
+
+### Resources
+
+- [Empirical Economics Article](https://link.springer.com/article/10.1007/s00181-024-02633-9)
+- [Full text (PDF)](https://nathanlane.info/research/historical-state-vietnam-rebuttal/historical-state-vietnam-rebuttal.pdf)
+
 ## Manufacturing Revolutions: Industrial Policy and Industrialization in South Korea
 
 https://nathanlane.info/research/manufacturing-revolutions/
