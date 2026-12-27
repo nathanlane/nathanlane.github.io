@@ -30,6 +30,18 @@ Digital State Capacity is the ability of governments to deploy ICT infrastructur
 - [SSRN Working Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7204582)
 - [arXiv Preprint](https://arxiv.org/abs/2608.03221)
 
+## Export-Oriented Industrial Policy and the East Asian Miracle
+
+https://nathanlane.info/research/export-oriented-industrial-policy/
+
+### Abstract
+
+We examine the relationship between the turn towards export-oriented industrial policy (EOIP) and aggregate economic development in postwar East Asia. Drawing on historical evidence, we date the turn in Japan, Taiwan, South Korea, and Singapore and show that it combined macroeconomic reforms with substantial industrial policy interventions. We estimate cohort-specific effects using a synthetic difference-in-differences design with historically grounded estimation windows and placebo-based inference. We find statistically significant gains in both GDP per capita and exports per capita. Ten years after the turn, the average effects are 0.417 log points on GDP per capita and 1.439 log points on exports per capita. These gains coincide with capital deepening, higher employment per capita, and improvements in total factor productivity (TFP). Using growth accounting, we show that rising employment per capita and capital deepening contribute almost equally to the estimated gain in GDP per capita. The prominent role of factor accumulation in East Asian growth is thus compatible with substantial productivity gains associated with the turn towards export orientation. Together, our findings suggest that industrial policy—specifically EOIP—and outward orientation were intertwined, and associated with East Asia’s rapid postwar growth.
+
+### Resources
+
+- [Full text (PDF)](https://nathanlane.info/research/export-oriented-industrial-policy/export-oriented-industrial-policy.pdf)
+
 ## Geopolitics and Export Miracles: Firm-Level Evidence from U.S. War Procurement in Korea
 
 https://nathanlane.info/research/geopolitics-export-miracles/
